@@ -1,4 +1,4 @@
-# Proyek Aplikasi Diari P6Minda
+# Proyek Aplikasi Diary
 
 Sebuah aplikasi diari modern untuk Android yang dikembangkan menggunakan teknologi terbaru dari ekosistem Android Jetpack.
 
