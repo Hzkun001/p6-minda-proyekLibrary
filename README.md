@@ -1,4 +1,4 @@
-# Proyek Aplikasi Diari P6Minda Nimanda
+# Proyek Aplikasi Diari P6Minda
 
 Sebuah aplikasi diari modern untuk Android yang dikembangkan menggunakan teknologi terbaru dari ekosistem Android Jetpack.
 
@@ -38,9 +38,13 @@ Untuk menjalankan proyek ini, ikuti langkah-langkah berikut:
 
 Proyek ini mengikuti arsitektur yang direkomendasikan Google dengan pemisahan yang jelas antara UI, data, dan logika bisnis, memanfaatkan komponen arsitektur Android Jetpack.
 
-## Kontributor
-
-- **Akhmad Hafidz Ardianto**
+## Dokumentasi Proyek
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/efc5cf04-a158-4857-9ab7-e541c40d747e" width="350" alt="Screenshot 1" />
+  <img src="https://github.com/user-attachments/assets/621c06e7-7466-4f40-9261-428beff1522c" width="350" alt="Screenshot 2" />
+  <img src="https://github.com/user-attachments/assets/f8384a45-8b87-4055-a4d4-e28309d54cbe" width="350" alt="Screenshot 3" />
+  <img src="https://github.com/user-attachments/assets/1b4da6b7-59b8-4308-9ba1-028de922090c" width="350" alt="Screenshot 4" />
+</p>
 
 ---
 *README ini dibuat secara otomatis berdasarkan struktur dan dependensi proyek.*
